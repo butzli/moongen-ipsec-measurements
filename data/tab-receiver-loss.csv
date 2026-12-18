@@ -1,0 +1,7 @@
+reserved,descs,gradual,ipsec,cleartext,ipsecpct,cleartextpct
+yes,yes,yes,0,0,0,0
+yes,yes,no,0,0,0,0
+yes,no,yes,0,0,0,0
+yes,no,no,{7,940--9,282},0,{0.00066--0.00077},0
+no,yes,yes,{18,475--71,495},{46,565--50,484},{0.0015--0.0059},{0.0077--0.0083}
+no,no,yes,{17,907--94,040},{0--60,870},{0.0015--0.0077},{0--0.010}

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 460" width="840" height="460" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title>How a run works: which script calls which</title>
+  <style>
+    .box { fill: #f6f8fa; stroke: #d0d7de; stroke-width: 1.5; }
+    .mg { fill: #ddf4ff; stroke: #54aeff; stroke-width: 1.5; }
+    .name { fill: #1f2328; font-size: 13.5px; font-weight: 600; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .sub { fill: #59636e; font-size: 11.5px; }
+    .lbl { fill: #59636e; font-size: 11.5px; }
+    .edge { stroke: #8c959f; stroke-width: 1.6; fill: none; }
+    .head { fill: #8c959f; }
+        .box { fill: #161b22; stroke: #3d444d; }
+      .mg { fill: #0c2d6b; stroke: #1f6feb; }
+      .name { fill: #e6edf3; }
+      .sub, .lbl { fill: #9198a1; }
+      .edge { stroke: #6e7681; }
+      .head { fill: #6e7681; }
+  </style>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path class="head" d="M0,0 L10,5 L0,10 z"/>
+    </marker>
+  </defs>
+  <!-- edges -->
+  <path class="edge" d="M550,70 V88 H400 V108" marker-end="url(#a)"/>
+  <path class="edge" d="M550,88 H700 V108" marker-end="url(#a)"/>
+  <path class="edge" d="M400,166 V198" marker-end="url(#a)"/>
+  <path class="edge" d="M700,166 V198" marker-end="url(#a)"/>
+  <path class="edge" d="M400,256 V302" marker-end="url(#a)"/>
+  <path class="edge" d="M400,280 H130 V302" marker-end="url(#a)"/>
+  <text class="lbl" x="265" y="274" text-anchor="middle">IKE=1 · DUT=1</text>
+  <path class="edge" d="M400,360 V392" marker-end="url(#a)"/>
+  <!-- boxes -->
+  <rect class="box" x="425" y="12" width="250" height="58" rx="8"/>
+  <text class="name" x="550" y="37" text-anchor="middle">ma-messreihen/tab-*.sh</text>
+  <text class="sub" x="550" y="56" text-anchor="middle">a measurement series</text>
+  <rect class="box" x="285" y="108" width="230" height="58" rx="8"/>
+  <text class="name" x="400" y="133" text-anchor="middle">trial-loss-by-rate.sh</text>
+  <text class="sub" x="400" y="152" text-anchor="middle">one trial, one line: loss per end</text>
+  <rect class="box" x="585" y="108" width="230" height="58" rx="8"/>
+  <text class="name" x="700" y="133" text-anchor="middle">ipsec.sh · cleartext.sh</text>
+  <text class="sub" x="700" y="152" text-anchor="middle">one run in one direction</text>
+  <rect class="box" x="285" y="198" width="230" height="58" rx="8"/>
+  <text class="name" x="400" y="223" text-anchor="middle">transceiver.sh</text>
+  <text class="sub" x="400" y="242" text-anchor="middle">one run in both directions</text>
+  <rect class="mg" x="585" y="198" width="230" height="58" rx="8"/>
+  <text class="name" x="700" y="223" text-anchor="middle">ipsec-gen → ipsec-sink</text>
+  <text class="sub" x="700" y="242" text-anchor="middle">MoonGen, or plain-gen → plain-sink</text>
+  <rect class="box" x="15" y="302" width="230" height="58" rx="8"/>
+  <text class="name" x="130" y="327" text-anchor="middle">ike/ike-up.sh</text>
+  <text class="sub" x="130" y="346" text-anchor="middle">negotiate the SAs</text>
+  <rect class="box" x="285" y="302" width="230" height="58" rx="8"/>
+  <text class="name" x="400" y="327" text-anchor="middle">transceiver-node.sh</text>
+  <text class="sub" x="400" y="346" text-anchor="middle">one end, on its node</text>
+  <rect class="mg" x="285" y="392" width="230" height="58" rx="8"/>
+  <text class="name" x="400" y="417" text-anchor="middle">ipsec-transceiver</text>
+  <text class="sub" x="400" y="436" text-anchor="middle">MoonGen, or plain-transceiver</text>
+</svg>

@@ -1,0 +1,11 @@
+traffic,trafficname,cores,rfc,rfcub,ndr,ndrub,pdr,pdrub,linerate
+esp1,{\acrshort{esp}, one tunnel per core},10,81,82,85,86,85,86,90.6
+esp1,,12,91,92,93,94,96,97,
+esp1,,15,102,103,103,104,105,106,
+esptun,{\acrshort{esp}, 64 tunnels},15,98,99,99,100,100,101,90.6
+esptun,{\acrshort{esp}, 256 tunnels},15,100,101,102,103,102,103,
+esptun,{\acrshort{esp}, 1024 tunnels},15,104,105,105,106,105,106,
+esptun,{\acrshort{esp}, 2048 tunnels},15,99,100,102,103,100,101,
+cleartext,Cleartext,9,76,77,77,78,76,77,148.8
+cleartext,,12,91,92,92,93,92,93,
+cleartext,,15,102,103,103,104,103,104,

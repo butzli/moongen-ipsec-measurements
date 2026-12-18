@@ -1,0 +1,9 @@
+direction,sas,esn,sent,accepted,rejected
+generator,derived,no,{211,392},{211,392},0
+generator,derived,yes,{211,456},{211,456},0
+generator,IKE,yes,{211,392},{211,392},0
+generator,wrong key,no,{211,456},0,{211,456}
+kernel,derived,no,{200,000},{200,000},0
+kernel,derived,yes,{200,000},{200,000},0
+kernel,IKE,yes,{200,000},{200,000},0
+kernel,wrong key,no,{200,000},0,{200,000}

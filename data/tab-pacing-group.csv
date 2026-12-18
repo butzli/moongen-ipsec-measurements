@@ -1,0 +1,7 @@
+traffic,g,runs,lossless,rateheld
+esp,1,3,0,0
+esp,2,13,13,13
+esp,4,13,11,13
+cleartext,1,3,3,3
+cleartext,2,3,3,3
+cleartext,4,3,3,3
